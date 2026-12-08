@@ -1,0 +1,8 @@
+langgraph 
+langgraph-cli[inmem]
+langchain 
+langchain-core 
+langgraph 
+langchain-ollama 
+pydantic 
+python-dotenv

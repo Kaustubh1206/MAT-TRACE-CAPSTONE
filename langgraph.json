@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "graph": "retail_mas.graph:graph"
+  },
+  "env": ".env"
+}
